@@ -2,11 +2,12 @@ data_ingestion:
   test_size: 0.2
 
 feature_engineering:
-  max_features: 50
+  max_features: 150
 
 model_training:
-  max_iter: 100
+  max_iter: 55
 
 random_forest:
-  n_estimators: 100
+  n_estimators: 45
   random_state: 42
+
